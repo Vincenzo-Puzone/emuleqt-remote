@@ -27,3 +27,12 @@ L'APK è firmato con `~/.android/emuleqt-remote.keystore`: **tienine una copia**
 senza la stessa chiave gli aggiornamenti non si installano sopra la versione esistente.
 La password del keystore non è nella repo: `build.sh` la legge da `$EMULEQT_KS_PASS`
 oppure da `~/.android/emuleqt-remote.keystore.pass` (salva anche questo file insieme al keystore).
+
+## Licenza
+
+Copyright (C) 2026 Vincenzo Puzone
+
+Questo programma è software libero: puoi ridistribuirlo e/o modificarlo secondo i termini della
+GNU General Public License pubblicata dalla Free Software Foundation, versione 3 o (a tua scelta)
+qualsiasi versione successiva. Distribuito SENZA ALCUNA GARANZIA. Il testo completo è in
+[`LICENSE`](LICENSE).
